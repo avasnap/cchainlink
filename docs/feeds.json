@@ -264,12 +264,6 @@
     "asset_class": "Price Feed"
   },
   {
-    "name": "MIMATIC / USD",
-    "proxy_address": "0x5D1F504211c17365CA66353442a74D4435A8b778",
-    "decimals": 8,
-    "asset_class": "Price Feed"
-  },
-  {
     "name": "MWIN NAV",
     "proxy_address": "0x4f16bb738C589852B6E7Ce202D2ce7906C547E05",
     "decimals": 8,
