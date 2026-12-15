@@ -432,6 +432,12 @@
     "asset_class": "Price Feed"
   },
   {
+    "name": "USAT / USD",
+    "proxy_address": "0x427BACc4ca846F510fDa2A2450d029DCF281625b",
+    "decimals": 8,
+    "asset_class": "Price Feed"
+  },
+  {
     "name": "USDC / USD",
     "proxy_address": "0xF096872672F44d6EBA71458D74fe67F9a77a23B9",
     "decimals": 8,
