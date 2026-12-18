@@ -168,12 +168,6 @@
     "asset_class": "Price Feed"
   },
   {
-    "name": "FRAX / USD",
-    "proxy_address": "0xbBa56eF1565354217a3353a466edB82E8F25b08e",
-    "decimals": 8,
-    "asset_class": "Price Feed"
-  },
-  {
     "name": "GHO / USD",
     "proxy_address": "0x076DE3812BDbdAe1330064fc01Adf7f4EAa123f3",
     "decimals": 8,
